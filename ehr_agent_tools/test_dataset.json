@@ -1,0 +1,59 @@
+[
+    {
+        "question": "Find cases of patients with chest pain and shortness of breath",
+        "expected_answer": "Should return relevant MIMIC cases with similar symptoms and diagnoses"
+    },
+    {
+        "question": "What are the common symptoms of diabetes?",
+        "expected_answer": "Should provide information about diabetes symptoms from MIMIC or web sources"
+    },
+    {
+        "question": "Search for patients diagnosed with pneumonia",
+        "expected_answer": "Should return MIMIC cases with pneumonia diagnosis"
+    },
+    {
+        "question": "What are the latest treatment guidelines for hypertension?",
+        "expected_answer": "Should use web search to find current treatment protocols"
+    },
+    {
+        "question": "Find cases where patients had fever and cough",
+        "expected_answer": "Should return relevant clinical cases from MIMIC database"
+    },
+    {
+        "question": "What is the mortality rate for patients with sepsis?",
+        "expected_answer": "Should search MIMIC database or web for sepsis mortality statistics"
+    },
+    {
+        "question": "Search for patients with heart failure who are over 65 years old",
+        "expected_answer": "Should filter MIMIC cases by diagnosis and demographics"
+    },
+    {
+        "question": "What are the side effects of aspirin?",
+        "expected_answer": "Should use web search to find medication information"
+    },
+    {
+        "question": "Find cases of patients who had emergency admissions",
+        "expected_answer": "Should return MIMIC cases with emergency admission type"
+    },
+    {
+        "question": "What are the diagnostic criteria for acute myocardial infarction?",
+        "expected_answer": "Should provide diagnostic information from web or MIMIC sources"
+    },
+    {
+        "question": "Query patients over 70 years old with diabetes",
+        "expected_answer": "Should use structured query to find exact demographic and diagnosis data"
+    },
+    {
+        "question": "Show me emergency admissions by gender",
+        "expected_answer": "Should query structured demographics table filtered by admission type"
+    },
+    {
+        "question": "Find all patients with ICD9 code 250 (diabetes)",
+        "expected_answer": "Should use structured query to search diagnoses by ICD9 code"
+    },
+    {
+        "question": "List medications prescribed for hypertension patients",
+        "expected_answer": "Should query structured data combining diagnoses and prescriptions"
+    }
+]
+

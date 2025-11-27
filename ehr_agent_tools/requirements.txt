@@ -1,0 +1,25 @@
+# Core dependencies
+smolagents>=0.1.0
+litellm>=1.0.0
+
+# Embedding models
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Vector database
+chromadb>=0.4.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web search
+tavily-python>=0.3.0
+
+# LLM APIs
+openai>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.66.0
+

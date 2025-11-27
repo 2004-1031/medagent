@@ -1,0 +1,6071 @@
+{
+  "summary": [
+    {
+      "mode_name": "Agentic RAG (LLM decides when to use tools)",
+      "total": 200,
+      "correct": 32,
+      "accuracy": 16.0
+    },
+    {
+      "mode_name": "LLM Only",
+      "total": 200,
+      "correct": 34,
+      "accuracy": 17.0
+    },
+    {
+      "mode_name": "LLM + RAG",
+      "total": 200,
+      "correct": 41,
+      "accuracy": 20.5
+    },
+    {
+      "mode_name": "LLM + Web Search (10 snippets)",
+      "total": 200,
+      "correct": 41,
+      "accuracy": 20.5
+    },
+    {
+      "mode_name": "MedAgent (RAG + Web Search with RAG reranking)",
+      "total": 200,
+      "correct": 45,
+      "accuracy": 22.5
+    }
+  ],
+  "details": {
+    "Agentic RAG (LLM decides when to use tools)": {
+      "total": 200,
+      "correct": 32,
+      "accuracy": 16.0,
+      "details": [
+        {
+          "prompt_id": "Text-0",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-1",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-2",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-3",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-4",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-5",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-6",
+          "predicted": "F",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-7",
+          "predicted": "E",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-8",
+          "predicted": "J",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-9",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-10",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-11",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-12",
+          "predicted": "G",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-13",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-14",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-15",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-16",
+          "predicted": null,
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-17",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-18",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-19",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-20",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-21",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-22",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-23",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-24",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-25",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-26",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-27",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-28",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-29",
+          "predicted": "H",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-30",
+          "predicted": null,
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-31",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-32",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-33",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-34",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-35",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-36",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-37",
+          "predicted": null,
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-38",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-39",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-40",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-41",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-42",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-43",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-44",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-45",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-46",
+          "predicted": "G",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-47",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-48",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-49",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-50",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-51",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-52",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-53",
+          "predicted": "H",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-54",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-55",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-56",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-57",
+          "predicted": "E",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-58",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-59",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-60",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-61",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-62",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-63",
+          "predicted": "D",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-64",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-65",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-66",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-67",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-68",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-69",
+          "predicted": "J",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-70",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-71",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-72",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-73",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-74",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-75",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-76",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-77",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-78",
+          "predicted": null,
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-79",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-80",
+          "predicted": "J",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-81",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-82",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-83",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-84",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-85",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-86",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-87",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-88",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-89",
+          "predicted": "E",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-90",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-91",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-92",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-93",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-94",
+          "predicted": "H",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-95",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-96",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-97",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-98",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-99",
+          "predicted": "E",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-100",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-101",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-102",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-103",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-104",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-105",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-106",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-107",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-108",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-109",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-110",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-111",
+          "predicted": "E",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-112",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-113",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-114",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-115",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-116",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-117",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-118",
+          "predicted": "H",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-119",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-120",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-121",
+          "predicted": null,
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-122",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-123",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-124",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-125",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-126",
+          "predicted": "F",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-127",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-128",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-129",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-130",
+          "predicted": "E",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-131",
+          "predicted": "H",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-132",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-133",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-134",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-135",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-136",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-137",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-138",
+          "predicted": "H",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-139",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-140",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-141",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-142",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-143",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-144",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-145",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-146",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-147",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-148",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-149",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-150",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-151",
+          "predicted": "E",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-152",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-153",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-154",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-155",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-156",
+          "predicted": "H",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-157",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-158",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-159",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-160",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-161",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-162",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-163",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-164",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-165",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-166",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-167",
+          "predicted": "J",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-168",
+          "predicted": "D",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-169",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-170",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-171",
+          "predicted": "F",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-172",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-173",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-174",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-175",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-176",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-177",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-178",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-179",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-180",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-181",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-182",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-183",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-184",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-185",
+          "predicted": "G",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-186",
+          "predicted": null,
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-187",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-188",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-189",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-190",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-191",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-192",
+          "predicted": "F",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-193",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-194",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-195",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-196",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-197",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-198",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-199",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        }
+      ]
+    },
+    "LLM Only": {
+      "total": 200,
+      "correct": 34,
+      "accuracy": 17.0,
+      "details": [
+        {
+          "prompt_id": "Text-0",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-1",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-2",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-3",
+          "predicted": "J",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-4",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-5",
+          "predicted": "G",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-6",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-7",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-8",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-9",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-10",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-11",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-12",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-13",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-14",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-15",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-16",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-17",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-18",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-19",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-20",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-21",
+          "predicted": "J",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-22",
+          "predicted": "J",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-23",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-24",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-25",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-26",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-27",
+          "predicted": null,
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-28",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-29",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-30",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-31",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-32",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-33",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-34",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-35",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-36",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-37",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-38",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-39",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-40",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-41",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-42",
+          "predicted": "F",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-43",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-44",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-45",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-46",
+          "predicted": "G",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-47",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-48",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-49",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-50",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-51",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-52",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-53",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-54",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-55",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-56",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-57",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-58",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-59",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-60",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-61",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-62",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-63",
+          "predicted": "A",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-64",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-65",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-66",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-67",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-68",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-69",
+          "predicted": "J",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-70",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-71",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-72",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-73",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-74",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-75",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-76",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-77",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-78",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-79",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-80",
+          "predicted": "E",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-81",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-82",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-83",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-84",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-85",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-86",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-87",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-88",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-89",
+          "predicted": "E",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-90",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-91",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-92",
+          "predicted": "H",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-93",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-94",
+          "predicted": "J",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-95",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-96",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-97",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-98",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-99",
+          "predicted": "E",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-100",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-101",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-102",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-103",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-104",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-105",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-106",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-107",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-108",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-109",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-110",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-111",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-112",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-113",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-114",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-115",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-116",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-117",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-118",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-119",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-120",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-121",
+          "predicted": "F",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-122",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-123",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-124",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-125",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-126",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-127",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-128",
+          "predicted": "A",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-129",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-130",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-131",
+          "predicted": "J",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-132",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-133",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-134",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-135",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-136",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-137",
+          "predicted": "J",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-138",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-139",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-140",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-141",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-142",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-143",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-144",
+          "predicted": "A",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-145",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-146",
+          "predicted": null,
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-147",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-148",
+          "predicted": "J",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-149",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-150",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-151",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-152",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-153",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-154",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-155",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-156",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-157",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-158",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-159",
+          "predicted": "A",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-160",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-161",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-162",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-163",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-164",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-165",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-166",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-167",
+          "predicted": "J",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-168",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-169",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-170",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-171",
+          "predicted": "F",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-172",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-173",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-174",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-175",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-176",
+          "predicted": "A",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-177",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-178",
+          "predicted": "E",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-179",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-180",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-181",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-182",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-183",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-184",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-185",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-186",
+          "predicted": "J",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-187",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-188",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-189",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-190",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-191",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-192",
+          "predicted": "J",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-193",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-194",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-195",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-196",
+          "predicted": "D",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-197",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-198",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-199",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        }
+      ]
+    },
+    "LLM + RAG": {
+      "total": 200,
+      "correct": 41,
+      "accuracy": 20.5,
+      "details": [
+        {
+          "prompt_id": "Text-0",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-1",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-2",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-3",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-4",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-5",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-6",
+          "predicted": null,
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-7",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-8",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-9",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-10",
+          "predicted": null,
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-11",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-12",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-13",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-14",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-15",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-16",
+          "predicted": null,
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-17",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-18",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-19",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-20",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-21",
+          "predicted": "G",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-22",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-23",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-24",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-25",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-26",
+          "predicted": "E",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-27",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-28",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-29",
+          "predicted": "H",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-30",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-31",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-32",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-33",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-34",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-35",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-36",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-37",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-38",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-39",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-40",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-41",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-42",
+          "predicted": "F",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-43",
+          "predicted": null,
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-44",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-45",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-46",
+          "predicted": "G",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-47",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-48",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-49",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-50",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-51",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-52",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-53",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-54",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-55",
+          "predicted": "C",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-56",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-57",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-58",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-59",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-60",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-61",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-62",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-63",
+          "predicted": "A",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-64",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-65",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-66",
+          "predicted": "C",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-67",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-68",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-69",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-70",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-71",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-72",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-73",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-74",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-75",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-76",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-77",
+          "predicted": null,
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-78",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-79",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-80",
+          "predicted": "E",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-81",
+          "predicted": null,
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-82",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-83",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-84",
+          "predicted": null,
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-85",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-86",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-87",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-88",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-89",
+          "predicted": "E",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-90",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-91",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-92",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-93",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-94",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-95",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-96",
+          "predicted": "E",
+          "actual": "E",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-97",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-98",
+          "predicted": "G",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-99",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-100",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-101",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-102",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-103",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-104",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-105",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-106",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-107",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-108",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-109",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-110",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-111",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-112",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-113",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-114",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-115",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-116",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-117",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-118",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-119",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-120",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-121",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-122",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-123",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-124",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-125",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-126",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-127",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-128",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-129",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-130",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-131",
+          "predicted": "G",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-132",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-133",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-134",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-135",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-136",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-137",
+          "predicted": "J",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-138",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-139",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-140",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-141",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-142",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-143",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-144",
+          "predicted": "A",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-145",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-146",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-147",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-148",
+          "predicted": "G",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-149",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-150",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-151",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-152",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-153",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-154",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-155",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-156",
+          "predicted": "H",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-157",
+          "predicted": "F",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-158",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-159",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-160",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-161",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-162",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-163",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-164",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-165",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-166",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-167",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-168",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-169",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-170",
+          "predicted": "A",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-171",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-172",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-173",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-174",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-175",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-176",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-177",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-178",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-179",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-180",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-181",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-182",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-183",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-184",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-185",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-186",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-187",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-188",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-189",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-190",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-191",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-192",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-193",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-194",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-195",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-196",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-197",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-198",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-199",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        }
+      ]
+    },
+    "LLM + Web Search (10 snippets)": {
+      "total": 200,
+      "correct": 41,
+      "accuracy": 20.5,
+      "details": [
+        {
+          "prompt_id": "Text-0",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-1",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-2",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-3",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-4",
+          "predicted": "C",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-5",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-6",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-7",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-8",
+          "predicted": null,
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-9",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-10",
+          "predicted": null,
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-11",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-12",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-13",
+          "predicted": "E",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-14",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-15",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-16",
+          "predicted": null,
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-17",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-18",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-19",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-20",
+          "predicted": null,
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-21",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-22",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-23",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-24",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-25",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-26",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-27",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-28",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-29",
+          "predicted": "C",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-30",
+          "predicted": null,
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-31",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-32",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-33",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-34",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-35",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-36",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-37",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-38",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-39",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-40",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-41",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-42",
+          "predicted": "D",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-43",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-44",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-45",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-46",
+          "predicted": "G",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-47",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-48",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-49",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-50",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-51",
+          "predicted": null,
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-52",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-53",
+          "predicted": null,
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-54",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-55",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-56",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-57",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-58",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-59",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-60",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-61",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-62",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-63",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-64",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-65",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-66",
+          "predicted": "C",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-67",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-68",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-69",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-70",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-71",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-72",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-73",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-74",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-75",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-76",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-77",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-78",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-79",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-80",
+          "predicted": "E",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-81",
+          "predicted": null,
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-82",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-83",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-84",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-85",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-86",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-87",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-88",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-89",
+          "predicted": "E",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-90",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-91",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-92",
+          "predicted": "H",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-93",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-94",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-95",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-96",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-97",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-98",
+          "predicted": "G",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-99",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-100",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-101",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-102",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-103",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-104",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-105",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-106",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-107",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-108",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-109",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-110",
+          "predicted": "H",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-111",
+          "predicted": "F",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-112",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-113",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-114",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-115",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-116",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-117",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-118",
+          "predicted": "H",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-119",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-120",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-121",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-122",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-123",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-124",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-125",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-126",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-127",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-128",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-129",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-130",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-131",
+          "predicted": "G",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-132",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-133",
+          "predicted": null,
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-134",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-135",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-136",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-137",
+          "predicted": "J",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-138",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-139",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-140",
+          "predicted": null,
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-141",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-142",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-143",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-144",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-145",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-146",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-147",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-148",
+          "predicted": "G",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-149",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-150",
+          "predicted": "J",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-151",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-152",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-153",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-154",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-155",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-156",
+          "predicted": "H",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-157",
+          "predicted": "G",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-158",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-159",
+          "predicted": "A",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-160",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-161",
+          "predicted": "H",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-162",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-163",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-164",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-165",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-166",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-167",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-168",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-169",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-170",
+          "predicted": "J",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-171",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-172",
+          "predicted": null,
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-173",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-174",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-175",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-176",
+          "predicted": "A",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-177",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-178",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-179",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-180",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-181",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-182",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-183",
+          "predicted": null,
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-184",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-185",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-186",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-187",
+          "predicted": null,
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-188",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-189",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-190",
+          "predicted": "A",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-191",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-192",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-193",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-194",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-195",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-196",
+          "predicted": null,
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-197",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-198",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-199",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        }
+      ]
+    },
+    "MedAgent (RAG + Web Search with RAG reranking)": {
+      "total": 200,
+      "correct": 45,
+      "accuracy": 22.5,
+      "details": [
+        {
+          "prompt_id": "Text-0",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-1",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-2",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-3",
+          "predicted": null,
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-4",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-5",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-6",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-7",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-8",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-9",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-10",
+          "predicted": "J",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-11",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-12",
+          "predicted": "E",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-13",
+          "predicted": null,
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-14",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-15",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-16",
+          "predicted": null,
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-17",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-18",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-19",
+          "predicted": "D",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-20",
+          "predicted": null,
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-21",
+          "predicted": "G",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-22",
+          "predicted": "D",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-23",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-24",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-25",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-26",
+          "predicted": "E",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-27",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-28",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-29",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-30",
+          "predicted": null,
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-31",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-32",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-33",
+          "predicted": "E",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-34",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-35",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-36",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-37",
+          "predicted": "I",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-38",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-39",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-40",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-41",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-42",
+          "predicted": "H",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-43",
+          "predicted": null,
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-44",
+          "predicted": "F",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-45",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-46",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-47",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-48",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-49",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-50",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-51",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-52",
+          "predicted": "I",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-53",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-54",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-55",
+          "predicted": "C",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-56",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-57",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-58",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-59",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-60",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-61",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-62",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-63",
+          "predicted": "D",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-64",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-65",
+          "predicted": "I",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-66",
+          "predicted": null,
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-67",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-68",
+          "predicted": "B",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-69",
+          "predicted": "I",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-70",
+          "predicted": "I",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-71",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-72",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-73",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-74",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-75",
+          "predicted": "C",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-76",
+          "predicted": "D",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-77",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-78",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-79",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-80",
+          "predicted": "E",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-81",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-82",
+          "predicted": "D",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-83",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-84",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-85",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-86",
+          "predicted": null,
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-87",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-88",
+          "predicted": "E",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-89",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-90",
+          "predicted": "B",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-91",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-92",
+          "predicted": "H",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-93",
+          "predicted": "B",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-94",
+          "predicted": "A",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-95",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-96",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-97",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-98",
+          "predicted": "H",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-99",
+          "predicted": "E",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-100",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-101",
+          "predicted": "C",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-102",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-103",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-104",
+          "predicted": "J",
+          "actual": "J",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-105",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-106",
+          "predicted": "H",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-107",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-108",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-109",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-110",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-111",
+          "predicted": "F",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-112",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-113",
+          "predicted": null,
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-114",
+          "predicted": "F",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-115",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-116",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-117",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-118",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-119",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-120",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-121",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-122",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-123",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-124",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-125",
+          "predicted": "B",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-126",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-127",
+          "predicted": "C",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-128",
+          "predicted": "I",
+          "actual": "I",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-129",
+          "predicted": "D",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-130",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-131",
+          "predicted": "G",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-132",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-133",
+          "predicted": "A",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-134",
+          "predicted": "G",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-135",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-136",
+          "predicted": "C",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-137",
+          "predicted": "J",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-138",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-139",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-140",
+          "predicted": "A",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-141",
+          "predicted": "D",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-142",
+          "predicted": "D",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-143",
+          "predicted": "G",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-144",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-145",
+          "predicted": "C",
+          "actual": "C",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-146",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-147",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-148",
+          "predicted": "G",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-149",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-150",
+          "predicted": "I",
+          "actual": "A",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-151",
+          "predicted": "E",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-152",
+          "predicted": "B",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-153",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-154",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-155",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-156",
+          "predicted": "H",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-157",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-158",
+          "predicted": "H",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-159",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-160",
+          "predicted": "F",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-161",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-162",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-163",
+          "predicted": "J",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-164",
+          "predicted": "C",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-165",
+          "predicted": "E",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-166",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-167",
+          "predicted": "D",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-168",
+          "predicted": "B",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-169",
+          "predicted": "G",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-170",
+          "predicted": "A",
+          "actual": "I",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-171",
+          "predicted": "A",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-172",
+          "predicted": "G",
+          "actual": "G",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-173",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-174",
+          "predicted": "F",
+          "actual": "F",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-175",
+          "predicted": "A",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-176",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-177",
+          "predicted": "E",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-178",
+          "predicted": "C",
+          "actual": "H",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-179",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-180",
+          "predicted": "A",
+          "actual": "A",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-181",
+          "predicted": "I",
+          "actual": "B",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-182",
+          "predicted": "B",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-183",
+          "predicted": "H",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-184",
+          "predicted": "C",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-185",
+          "predicted": "J",
+          "actual": "C",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-186",
+          "predicted": "H",
+          "actual": "H",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-187",
+          "predicted": "J",
+          "actual": "G",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-188",
+          "predicted": "B",
+          "actual": "B",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-189",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-190",
+          "predicted": "A",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-191",
+          "predicted": "D",
+          "actual": "D",
+          "correct": true
+        },
+        {
+          "prompt_id": "Text-192",
+          "predicted": "B",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-193",
+          "predicted": "I",
+          "actual": "E",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-194",
+          "predicted": "J",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-195",
+          "predicted": "G",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-196",
+          "predicted": "I",
+          "actual": "F",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-197",
+          "predicted": "F",
+          "actual": "D",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-198",
+          "predicted": "D",
+          "actual": "J",
+          "correct": false
+        },
+        {
+          "prompt_id": "Text-199",
+          "predicted": "A",
+          "actual": "B",
+          "correct": false
+        }
+      ]
+    }
+  }
+}

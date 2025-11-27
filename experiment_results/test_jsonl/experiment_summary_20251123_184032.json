@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "input_file": "data",
+    "dataset": "test_jsonl",
+    "num_samples": 200,
+    "model": "DeepSeek-V3",
+    "load_embedding": true,
+    "generated_at": "2025-11-23T18:40:32.247639"
+  },
+  "modes": {
+    "llm": {
+      "mode_name": "LLM Only",
+      "total": 200,
+      "successful": 200,
+      "failed": 0
+    },
+    "llm_rag": {
+      "mode_name": "LLM + RAG",
+      "total": 200,
+      "successful": 200,
+      "failed": 0
+    },
+    "llm_web": {
+      "mode_name": "LLM + Web Search (10 snippets)",
+      "total": 200,
+      "successful": 200,
+      "failed": 0
+    },
+    "medagent": {
+      "mode_name": "MedAgent (RAG + Web Search with RAG reranking)",
+      "total": 200,
+      "successful": 200,
+      "failed": 0
+    },
+    "agentic": {
+      "mode_name": "Agentic RAG (LLM decides when to use tools)",
+      "total": 200,
+      "successful": 200,
+      "failed": 0
+    }
+  }
+}

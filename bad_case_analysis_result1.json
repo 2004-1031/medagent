@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "results_dir": "/root/autodl-tmp/end/experiment_results/result1",
+    "analysis_date": "2025-11-22T12:41:17.946802",
+    "total_cases": 400
+  },
+  "stats": {
+    "total_cases": 400,
+    "llm_correct": 30,
+    "medagent_correct": 182,
+    "rag_correct": 44,
+    "web_correct": 182
+  },
+  "bad_cases": {
+    "llm_correct_medagent_error": [],
+    "llm_correct_medagent_wrong": [],
+    "llm_correct_rag_wrong": [
+      {
+        "prompt_id": "Text-21",
+        "question": "A 59-year-old male presents to his primary care physician with complaints of fatigue. He reports generally good health but has recently experienced weight loss, abdominal pain, and generalized fatigue...",
+        "expected_answer": "E: Leukemoid reaction",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The most likely diagnosis in this patient is **chronic myeloid leukemia (CML)** (Option G). Here’s the reasoning:\n\n### Key Findings Supporting CML:\n1. **Markedly Elevated Leukocyte Count (66,500/mm³)** – This is highly suggestive of a myeloproliferative neoplasm like CML.\n2. **Normal Differential** ...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-24",
+        "question": "A 68-year-old woman with chronic idiopathic thrombocytopenic purpura (ITP) visits her hematologist for routine follow-up. She has been receiving long-term corticosteroids for ITP and has undergone mul...",
+        "expected_answer": "G: Vaccinate: 2 weeks prior to surgery; Penicillin: at time of surgery for 5 years",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The correct answer is:\n\n**(G) Vaccinate: 2 weeks prior to surgery; Penicillin: at time of surgery for 5 years**\n\n### Explanation:\n1. **Vaccination Timing**:  \n   - Patients undergoing **splenectomy** are at lifelong risk of **overwhelming post-splenectomy infection (OPSI)**, primarily caused by **en...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-31",
+        "question": "A 15-year-old male presents with a persistent sensation of \"a funny feeling in my head\" following a fall during a skateboarding competition. He denies any other symptoms and reports a negative neurolo...",
+        "expected_answer": "D: Superior vertical strain",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The most likely diagnosis for this patient is **(B) Cranial base dysfunction**, specifically involving the **sphenobasilar synchondrosis (SBS)**.  \n\n### Explanation:  \n1. **Clinical Presentation**:  \n   - The patient has a persistent \"funny feeling in the head\" after trauma (fall during skateboardin...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-54",
+        "question": "Which clinical intervention is most likely to decrease the therapeutic ratio of a radiation treatment?\nAnswer Choices: (A) Addition of a selective EGFR-targeted therapy, such as cetuximab (B) Addition...",
+        "expected_answer": "G: Addition of a cytotoxic alkylating chemotherapeutic agent, such as cyclophosphamide",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The therapeutic ratio in radiation therapy refers to the balance between achieving tumor control and minimizing damage to normal tissues. To decrease the therapeutic ratio, an intervention would either reduce tumor control or increase toxicity to normal tissues. Let's evaluate each option:\n\n### **(A...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-96",
+        "question": "A 16-year-old female presents with a sore throat and breathing difficulties. She developed cough, congestion, runny nose, low-grade fever, and body aches two days ago. Today, her cough worsened and be...",
+        "expected_answer": "E: Staphylococcus aureus",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The patient's presentation is concerning for **acute bacterial tracheitis**, a severe, life-threatening condition characterized by **stridor, respiratory distress, high fever, and purulent secretions**. This is supported by:\n- **Inspiratory stridor** and **moderate intercostal retractions** (indicat...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-97",
+        "question": "A 24-year-old female presents to the clinic with symptoms of nausea, vomiting, and weight gain. Her medical history reveals a recent diagnosis of mild gastroenteritis following consumption of unpasteu...",
+        "expected_answer": "B: Ampicillin",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The most likely medication responsible for compromising the effectiveness of her oral contraceptives is **(B) Ampicillin**.  \n\n### Explanation:  \nSeveral antibiotics (e.g., **penicillins, tetracyclines, rifampin**) can reduce the efficacy of oral contraceptives by altering gut flora, which interfere...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-131",
+        "question": "A female newborn is diagnosed with a mutation in the PKD1 gene located on chromosome 16. What is the most likely finding on an abdominal ultrasound performed shortly after birth?\nAnswer Choices: (A) U...",
+        "expected_answer": "I: Normal kidneys",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The correct answer is **(I) Normal kidneys**.\n\n### Explanation:\nThe PKD1 gene mutation is associated with **autosomal dominant polycystic kidney disease (ADPKD)**, which is the most likely diagnosis in this case. However, ADPKD typically **does not manifest with visible cysts or significant kidney a...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-133",
+        "question": "A 72-year-old man with hypertension and type 2 diabetes mellitus is admitted to the hospital for the evaluation of breathlessness and fatigue. His pulse is 100/min, and blood pressure is 90/60 mm Hg. ...",
+        "expected_answer": "C: 20%",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "To determine the ejection fraction (EF) in this patient, we need to follow these steps:\n\n### **1. Understand the Given Data:**\n- **Heart Rate (HR):** 100/min  \n- **Blood Pressure (BP):** 90/60 mm Hg  \n- **Systemic Vascular Resistance (SVR):** 35 mm Hg × min/L  \n- **End-Systolic Volume (ESV):** 80 mL...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-152",
+        "question": "A 33-year-old female presents to urgent care with abdominal pain and progressively frequent bloody diarrhea over the past 4 days. She experiences 6 episodes of moderate-volume diarrhea daily, with str...",
+        "expected_answer": "I: *Campylobacter*",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The most likely pathogen responsible for this patient's symptoms is **Campylobacter** (Option I). Here's the reasoning:\n\n### Key Clinical Features:\n1. **Bloody diarrhea** (streaks of blood) without high fever or severe systemic symptoms.  \n2. **Recent exposure to untreated water** (camping trip, str...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-170",
+        "question": "A 40-year-old woman comes to the office with a 2-day history of pain in her right forearm. The pain started after she tripped and fell onto her outstretched right hand. She reports partial relief with...",
+        "expected_answer": "I: extension while applying an anteriorly directed thrust to the radial head",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The correct answer is **(J) flexion while applying an anteriorly directed thrust to the radial head**.\n\n### Explanation:\nThe patient has **posterior radial head dysfunction**, which means the radial head is displaced posteriorly (backward) relative to its normal articulation with the humerus and uln...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-188",
+        "question": "A 3-month-old boy is brought to the physician by his parents because of a 2-day history of poor feeding and lethargy. He was born at term and has had three episodes of bilateral otitis media since bir...",
+        "expected_answer": "B: Defective beta-2 integrin",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The patient's presentation includes recurrent otitis media, delayed umbilical cord separation, leukocytosis with neutrophilia, and systemic fungal infection (catalase-positive yeast, likely Candida species). These findings are highly suggestive of a primary immunodeficiency affecting neutrophil func...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      },
+      {
+        "prompt_id": "Text-198",
+        "question": "Among the following options, which risk factor is most strongly associated with post-operative wound complications following Achilles tendon repair?\nAnswer Choices: (A) Immediate surgery (B) Corticost...",
+        "expected_answer": "J: Tobacco use",
+        "llm_correct": true,
+        "medagent_correct": false,
+        "rag_correct": false,
+        "web_correct": false,
+        "llm_response": "The risk factor most strongly associated with post-operative wound complications following Achilles tendon repair is **(J) Tobacco use**.  \n\n### Explanation:  \nPost-operative wound complications, such as infection, delayed healing, and dehiscence, are significantly influenced by factors that impair ...",
+        "medagent_response": "",
+        "medagent_status": "unknown",
+        "medagent_error": null
+      }
+    ],
+    "llm_correct_web_wrong": []
+  },
+  "summary": {
+    "total_bad_cases": 0,
+    "error_cases": 0,
+    "wrong_answer_cases": 0
+  }
+}
