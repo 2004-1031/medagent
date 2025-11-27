@@ -1,6 +1,12 @@
 # 排除 db 文件夹
 db/
 
+# 排除大文件（超过 GitHub 100MB 限制）
+textbook_vector_db/**/*.bin
+textbook_vector_db/chroma.sqlite3
+mimic_vector_db/chroma.sqlite3
+*.sqlite3
+
 # Python 相关
 __pycache__/
 *.py[cod]
